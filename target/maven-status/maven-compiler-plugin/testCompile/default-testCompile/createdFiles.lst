@@ -1,0 +1,6 @@
+advanced\StreamPracticeTest.class
+basic\ConditionalPracticeTest.class
+basic\LoopPracticeTest.class
+advanced\JdbcPracticeTest.class
+advanced\ConcurrencyPracticeTest$ThrowingRunnable.class
+advanced\ConcurrencyPracticeTest.class
